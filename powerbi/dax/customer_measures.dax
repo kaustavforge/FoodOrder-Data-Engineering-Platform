@@ -1,0 +1,27 @@
+-- Uses dim_customers SCD Type 2 dimension and fact_orders.
+
+Current Customers =
+CALCULATE(
+    DISTINCTCOUNT(dim_customers[customer_id]),
+    dim_customers[is_current] = TRUE()
+)
+
+Customers with Delivered Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_orders[customer_id]),
+    fact_orders[order_status] = "DELIVERED"
+)
+
+Delivered Revenue per Customer =
+DIVIDE(
+    [Delivered Order Value],
+    [Customers with Delivered Orders],
+    0
+)
+
+Delivered Orders per Ordering Customer =
+DIVIDE(
+    [Delivered Orders],
+    [Customers with Delivered Orders],
+    0
+)

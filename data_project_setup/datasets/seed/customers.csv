@@ -1,0 +1,201 @@
+customer_id,first_name,last_name,email,phone,city,state,customer_segment,registration_date,updated_at
+C00001,Danielle,Johnson,customer1@example.com,+919900000001,Kolkata,West Bengal,REGULAR,2024-11-23,2024-11-23 00:00:00
+C00002,Joshua,Walker,customer2@example.com,+919900000002,Delhi,Delhi,REGULAR,2024-05-20,2024-05-20 00:00:00
+C00003,Jill,Rhodes,customer3@example.com,+919900000003,Kolkata,West Bengal,NEW,2024-03-12,2024-03-12 00:00:00
+C00004,Patricia,Miller,customer4@example.com,+919900000004,Kolkata,West Bengal,NEW,2024-10-06,2024-10-06 00:00:00
+C00005,Robert,Johnson,customer5@example.com,+919900000005,Kolkata,West Bengal,REGULAR,2024-08-04,2024-08-04 00:00:00
+C00006,Jeffery,Wagner,customer6@example.com,+919900000006,Delhi,Delhi,REGULAR,2024-02-17,2024-02-17 00:00:00
+C00007,Anthony,Gonzalez,customer7@example.com,+919900000007,Kolkata,West Bengal,NEW,2024-09-15,2024-09-15 00:00:00
+C00008,Debra,Gardner,customer8@example.com,+919900000008,Pune,Maharashtra,REGULAR,2024-04-11,2024-04-11 00:00:00
+C00009,Jeffrey,Lawrence,customer9@example.com,+919900000009,Mumbai,Maharashtra,REGULAR,2024-08-17,2024-08-17 00:00:00
+C00010,Lisa,Smith,customer10@example.com,+919900000010,Pune,Maharashtra,PREMIUM,2024-03-22,2024-03-22 00:00:00
+C00011,Linda,Wolfe,customer11@example.com,+919900000011,Delhi,Delhi,REGULAR,2024-05-22,2024-05-22 00:00:00
+C00012,Matthew,Moore,customer12@example.com,+919900000012,Kolkata,West Bengal,REGULAR,2024-06-21,2024-06-21 00:00:00
+C00013,Susan,Rogers,customer13@example.com,+919900000013,Kolkata,West Bengal,PREMIUM,2024-07-13,2024-07-13 00:00:00
+C00014,Christopher,Davis,customer14@example.com,+919900000014,Mumbai,Maharashtra,REGULAR,2024-06-25,2024-06-25 00:00:00
+C00015,Melanie,Munoz,customer15@example.com,+919900000015,Kolkata,West Bengal,PREMIUM,2024-08-23,2024-08-23 00:00:00
+C00016,Lindsay,Blair,customer16@example.com,+919900000016,Mumbai,Maharashtra,NEW,2024-02-10,2024-02-10 00:00:00
+C00017,Amanda,Dudley,customer17@example.com,+919900000017,Mumbai,Maharashtra,NEW,2024-11-12,2024-11-12 00:00:00
+C00018,Nicholas,Arnold,customer18@example.com,+919900000018,Kolkata,West Bengal,REGULAR,2024-04-08,2024-04-08 00:00:00
+C00019,Maria,Montgomery,customer19@example.com,+919900000019,Delhi,Delhi,PREMIUM,2024-12-04,2024-12-04 00:00:00
+C00020,Michelle,Ray,customer20@example.com,+919900000020,Delhi,Delhi,REGULAR,2024-02-10,2024-02-10 00:00:00
+C00021,Janet,Williams,customer21@example.com,+919900000021,Mumbai,Maharashtra,PREMIUM,2024-07-13,2024-07-13 00:00:00
+C00022,Jeremy,Roberts,customer22@example.com,+919900000022,Mumbai,Maharashtra,REGULAR,2024-11-21,2024-11-21 00:00:00
+C00023,Christopher,Hall,customer23@example.com,+919900000023,Mumbai,Maharashtra,REGULAR,2024-07-08,2024-07-08 00:00:00
+C00024,Craig,Ramirez,customer24@example.com,+919900000024,Mumbai,Maharashtra,NEW,2024-12-09,2024-12-09 00:00:00
+C00025,Cynthia,Diaz,customer25@example.com,+919900000025,Kolkata,West Bengal,NEW,2024-12-15,2024-12-15 00:00:00
+C00026,Mitchell,Clark,customer26@example.com,+919900000026,Delhi,Delhi,NEW,2024-11-21,2024-11-21 00:00:00
+C00027,Joseph,Zuniga,customer27@example.com,+919900000027,Delhi,Delhi,PREMIUM,2024-05-05,2024-05-05 00:00:00
+C00028,Deborah,Lynch,customer28@example.com,+919900000028,Mumbai,Maharashtra,NEW,2024-07-13,2024-07-13 00:00:00
+C00029,George,Daniel,customer29@example.com,+919900000029,Delhi,Delhi,NEW,2024-12-18,2024-12-18 00:00:00
+C00030,Frank,Gray,customer30@example.com,+919900000030,Kolkata,West Bengal,REGULAR,2024-06-15,2024-06-15 00:00:00
+C00031,Veronica,Bowman,customer31@example.com,+919900000031,Mumbai,Maharashtra,PREMIUM,2024-01-17,2024-01-17 00:00:00
+C00032,Angela,Cohen,customer32@example.com,+919900000032,Kolkata,West Bengal,REGULAR,2024-05-17,2024-05-17 00:00:00
+C00033,Megan,Parsons,customer33@example.com,+919900000033,Mumbai,Maharashtra,REGULAR,2024-10-17,2024-10-17 00:00:00
+C00034,Jeremy,Johnson,customer34@example.com,+919900000034,Pune,Maharashtra,PREMIUM,2024-12-01,2024-12-01 00:00:00
+C00035,Leslie,Adams,customer35@example.com,+919900000035,Pune,Maharashtra,REGULAR,2024-11-25,2024-11-25 00:00:00
+C00036,Jason,Hahn,customer36@example.com,+919900000036,Delhi,Delhi,REGULAR,2024-05-15,2024-05-15 00:00:00
+C00037,Nancy,Edwards,customer37@example.com,+919900000037,Mumbai,Maharashtra,NEW,2024-10-14,2024-10-14 00:00:00
+C00038,Diana,Foster,customer38@example.com,+919900000038,Pune,Maharashtra,NEW,2024-10-26,2024-10-26 00:00:00
+C00039,Robin,Ellis,customer39@example.com,+919900000039,Mumbai,Maharashtra,REGULAR,2024-07-23,2024-07-23 00:00:00
+C00040,Joseph,Wright,customer40@example.com,+919900000040,Pune,Maharashtra,REGULAR,2024-03-11,2024-03-11 00:00:00
+C00041,Anna,Baker,customer41@example.com,+919900000041,Kolkata,West Bengal,REGULAR,2024-01-25,2024-01-25 00:00:00
+C00042,Brenda,Hurst,customer42@example.com,+919900000042,Delhi,Delhi,NEW,2024-11-17,2024-11-17 00:00:00
+C00043,Reginald,Robinson,customer43@example.com,+919900000043,Kolkata,West Bengal,PREMIUM,2024-08-04,2024-08-04 00:00:00
+C00044,Whitney,Hicks,customer44@example.com,+919900000044,Pune,Maharashtra,NEW,2024-07-14,2024-07-14 00:00:00
+C00045,Christopher,Williams,customer45@example.com,+919900000045,Kolkata,West Bengal,NEW,2024-05-08,2024-05-08 00:00:00
+C00046,Daniel,Burton,customer46@example.com,+919900000046,Mumbai,Maharashtra,NEW,2024-02-28,2024-02-28 00:00:00
+C00047,Laura,Henderson,customer47@example.com,+919900000047,Kolkata,West Bengal,PREMIUM,2024-06-23,2024-06-23 00:00:00
+C00048,Bryan,James,customer48@example.com,+919900000048,Delhi,Delhi,PREMIUM,2024-08-10,2024-08-10 00:00:00
+C00049,Wendy,Rice,customer49@example.com,+919900000049,Mumbai,Maharashtra,NEW,2024-01-02,2024-01-02 00:00:00
+C00050,Tasha,Valencia,customer50@example.com,+919900000050,Kolkata,West Bengal,NEW,2024-04-01,2024-04-01 00:00:00
+C00051,Alexander,Le,customer51@example.com,+919900000051,Delhi,Delhi,REGULAR,2024-06-01,2024-06-01 00:00:00
+C00052,Erin,Herrera,customer52@example.com,+919900000052,Delhi,Delhi,NEW,2024-07-10,2024-07-10 00:00:00
+C00053,Joseph,Davidson,customer53@example.com,+919900000053,Kolkata,West Bengal,NEW,2024-09-28,2024-09-28 00:00:00
+C00054,Daniel,Graham,customer54@example.com,+919900000054,Pune,Maharashtra,REGULAR,2024-06-14,2024-06-14 00:00:00
+C00055,Shawn,Mckay,customer55@example.com,+919900000055,Mumbai,Maharashtra,PREMIUM,2024-02-27,2024-02-27 00:00:00
+C00056,Nancy,Baker,customer56@example.com,+919900000056,Kolkata,West Bengal,REGULAR,2024-05-02,2024-05-02 00:00:00
+C00057,Vincent,White,customer57@example.com,+919900000057,Kolkata,West Bengal,REGULAR,2024-10-17,2024-10-17 00:00:00
+C00058,Rita,Harrell,customer58@example.com,+919900000058,Kolkata,West Bengal,NEW,2024-09-05,2024-09-05 00:00:00
+C00059,Kenneth,Fowler,customer59@example.com,+919900000059,Delhi,Delhi,NEW,2024-03-05,2024-03-05 00:00:00
+C00060,Chelsea,Hernandez,customer60@example.com,+919900000060,Delhi,Delhi,PREMIUM,2024-08-31,2024-08-31 00:00:00
+C00061,Kathryn,Ryan,customer61@example.com,+919900000061,Pune,Maharashtra,REGULAR,2024-09-27,2024-09-27 00:00:00
+C00062,Kimberly,Moreno,customer62@example.com,+919900000062,Delhi,Delhi,NEW,2024-10-03,2024-10-03 00:00:00
+C00063,Aaron,Nguyen,customer63@example.com,+919900000063,Pune,Maharashtra,NEW,2024-06-08,2024-06-08 00:00:00
+C00064,Andrew,Hickman,customer64@example.com,+919900000064,Mumbai,Maharashtra,PREMIUM,2024-11-28,2024-11-28 00:00:00
+C00065,Natasha,Decker,customer65@example.com,+919900000065,Pune,Maharashtra,REGULAR,2024-09-21,2024-09-21 00:00:00
+C00066,Kyle,Brown,customer66@example.com,+919900000066,Delhi,Delhi,REGULAR,2024-05-06,2024-05-06 00:00:00
+C00067,Natalie,Arroyo,customer67@example.com,+919900000067,Kolkata,West Bengal,NEW,2024-06-22,2024-06-22 00:00:00
+C00068,Christopher,Tucker,customer68@example.com,+919900000068,Delhi,Delhi,NEW,2024-10-10,2024-10-10 00:00:00
+C00069,Chad,Hodges,customer69@example.com,+919900000069,Kolkata,West Bengal,REGULAR,2024-04-22,2024-04-22 00:00:00
+C00070,Katie,Anderson,customer70@example.com,+919900000070,Kolkata,West Bengal,REGULAR,2024-12-28,2024-12-28 00:00:00
+C00071,Thomas,Pierce,customer71@example.com,+919900000071,Kolkata,West Bengal,PREMIUM,2024-02-04,2024-02-04 00:00:00
+C00072,Joseph,Brennan,customer72@example.com,+919900000072,Delhi,Delhi,PREMIUM,2024-02-06,2024-02-06 00:00:00
+C00073,Rodney,Lewis,customer73@example.com,+919900000073,Pune,Maharashtra,REGULAR,2024-12-08,2024-12-08 00:00:00
+C00074,Amber,Blair,customer74@example.com,+919900000074,Delhi,Delhi,NEW,2024-10-03,2024-10-03 00:00:00
+C00075,James,Collins,customer75@example.com,+919900000075,Pune,Maharashtra,REGULAR,2024-10-19,2024-10-19 00:00:00
+C00076,Wanda,Santos,customer76@example.com,+919900000076,Pune,Maharashtra,REGULAR,2024-08-30,2024-08-30 00:00:00
+C00077,Samuel,Holmes,customer77@example.com,+919900000077,Kolkata,West Bengal,NEW,2024-02-18,2024-02-18 00:00:00
+C00078,David,Walker,customer78@example.com,+919900000078,Mumbai,Maharashtra,PREMIUM,2024-08-08,2024-08-08 00:00:00
+C00079,Matthew,Chapman,customer79@example.com,+919900000079,Pune,Maharashtra,NEW,2024-07-29,2024-07-29 00:00:00
+C00080,Jerry,Robinson,customer80@example.com,+919900000080,Kolkata,West Bengal,REGULAR,2024-01-28,2024-01-28 00:00:00
+C00081,Chad,Welch,customer81@example.com,+919900000081,Mumbai,Maharashtra,REGULAR,2024-07-25,2024-07-25 00:00:00
+C00082,Jeremy,Whitehead,customer82@example.com,+919900000082,Delhi,Delhi,REGULAR,2024-05-07,2024-05-07 00:00:00
+C00083,Michele,Jones,customer83@example.com,+919900000083,Pune,Maharashtra,REGULAR,2024-10-01,2024-10-01 00:00:00
+C00084,John,Caldwell,customer84@example.com,+919900000084,Delhi,Delhi,PREMIUM,2024-08-04,2024-08-04 00:00:00
+C00085,Jason,Anderson,customer85@example.com,+919900000085,Delhi,Delhi,REGULAR,2024-08-24,2024-08-24 00:00:00
+C00086,Selena,Duncan,customer86@example.com,+919900000086,Kolkata,West Bengal,REGULAR,2024-08-14,2024-08-14 00:00:00
+C00087,Thomas,Mueller,customer87@example.com,+919900000087,Kolkata,West Bengal,REGULAR,2024-11-29,2024-11-29 00:00:00
+C00088,Lindsey,Lee,customer88@example.com,+919900000088,Delhi,Delhi,PREMIUM,2024-05-01,2024-05-01 00:00:00
+C00089,Collin,Jordan,customer89@example.com,+919900000089,Pune,Maharashtra,REGULAR,2024-09-05,2024-09-05 00:00:00
+C00090,Rodney,Owens,customer90@example.com,+919900000090,Kolkata,West Bengal,REGULAR,2024-07-24,2024-07-24 00:00:00
+C00091,Jessica,Nunez,customer91@example.com,+919900000091,Kolkata,West Bengal,PREMIUM,2024-07-13,2024-07-13 00:00:00
+C00092,Tracey,Garcia,customer92@example.com,+919900000092,Pune,Maharashtra,PREMIUM,2024-05-15,2024-05-15 00:00:00
+C00093,Richard,Morgan,customer93@example.com,+919900000093,Pune,Maharashtra,REGULAR,2024-08-04,2024-08-04 00:00:00
+C00094,Michelle,Wright,customer94@example.com,+919900000094,Mumbai,Maharashtra,REGULAR,2024-04-07,2024-04-07 00:00:00
+C00095,James,West,customer95@example.com,+919900000095,Kolkata,West Bengal,NEW,2024-01-30,2024-01-30 00:00:00
+C00096,Robert,Ramirez,customer96@example.com,+919900000096,Kolkata,West Bengal,REGULAR,2024-06-09,2024-06-09 00:00:00
+C00097,John,Leblanc,customer97@example.com,+919900000097,Pune,Maharashtra,NEW,2024-10-26,2024-10-26 00:00:00
+C00098,Scott,Callahan,customer98@example.com,+919900000098,Delhi,Delhi,REGULAR,2024-09-28,2024-09-28 00:00:00
+C00099,Andrea,Williams,customer99@example.com,+919900000099,Kolkata,West Bengal,REGULAR,2024-09-17,2024-09-17 00:00:00
+C00100,Yvette,Huff,customer100@example.com,+919900000100,Kolkata,West Bengal,NEW,2024-02-05,2024-02-05 00:00:00
+C00101,Tanya,House,customer101@example.com,+919900000101,Pune,Maharashtra,REGULAR,2024-04-30,2024-04-30 00:00:00
+C00102,Melinda,Martin,customer102@example.com,+919900000102,Delhi,Delhi,NEW,2024-10-18,2024-10-18 00:00:00
+C00103,Todd,Lewis,customer103@example.com,+919900000103,Kolkata,West Bengal,NEW,2024-10-31,2024-10-31 00:00:00
+C00104,Richard,Brown,customer104@example.com,+919900000104,Pune,Maharashtra,NEW,2024-02-11,2024-02-11 00:00:00
+C00105,Nicholas,Galloway,customer105@example.com,+919900000105,Mumbai,Maharashtra,PREMIUM,2024-10-25,2024-10-25 00:00:00
+C00106,Joseph,Bowers,customer106@example.com,+919900000106,Mumbai,Maharashtra,REGULAR,2024-04-14,2024-04-14 00:00:00
+C00107,Spencer,Henderson,customer107@example.com,+919900000107,Pune,Maharashtra,REGULAR,2024-05-15,2024-05-15 00:00:00
+C00108,Susan,Cowan,customer108@example.com,+919900000108,Mumbai,Maharashtra,PREMIUM,2024-12-09,2024-12-09 00:00:00
+C00109,Angela,Higgins,customer109@example.com,+919900000109,Kolkata,West Bengal,REGULAR,2024-06-10,2024-06-10 00:00:00
+C00110,Eric,Phillips,customer110@example.com,+919900000110,Kolkata,West Bengal,REGULAR,2024-08-22,2024-08-22 00:00:00
+C00111,Tanya,Riley,customer111@example.com,+919900000111,Delhi,Delhi,NEW,2024-10-02,2024-10-02 00:00:00
+C00112,Amy,Adkins,customer112@example.com,+919900000112,Delhi,Delhi,PREMIUM,2024-05-15,2024-05-15 00:00:00
+C00113,Brian,Silva,customer113@example.com,+919900000113,Delhi,Delhi,PREMIUM,2024-02-05,2024-02-05 00:00:00
+C00114,Wesley,Farrell,customer114@example.com,+919900000114,Delhi,Delhi,PREMIUM,2024-05-25,2024-05-25 00:00:00
+C00115,Eric,Yu,customer115@example.com,+919900000115,Mumbai,Maharashtra,NEW,2024-10-05,2024-10-05 00:00:00
+C00116,Christopher,Lopez,customer116@example.com,+919900000116,Kolkata,West Bengal,NEW,2024-11-30,2024-11-30 00:00:00
+C00117,Brooke,Leonard,customer117@example.com,+919900000117,Mumbai,Maharashtra,NEW,2024-10-10,2024-10-10 00:00:00
+C00118,Joe,Wilson,customer118@example.com,+919900000118,Delhi,Delhi,PREMIUM,2024-02-23,2024-02-23 00:00:00
+C00119,Pamela,Sanchez,customer119@example.com,+919900000119,Kolkata,West Bengal,NEW,2024-02-29,2024-02-29 00:00:00
+C00120,Brooke,Harvey,customer120@example.com,+919900000120,Delhi,Delhi,PREMIUM,2024-10-10,2024-10-10 00:00:00
+C00121,Robert,Silva,customer121@example.com,+919900000121,Delhi,Delhi,NEW,2024-05-24,2024-05-24 00:00:00
+C00122,Alexandra,Donovan,customer122@example.com,+919900000122,Delhi,Delhi,NEW,2024-06-24,2024-06-24 00:00:00
+C00123,James,Moran,customer123@example.com,+919900000123,Mumbai,Maharashtra,NEW,2024-11-20,2024-11-20 00:00:00
+C00124,John,Foster,customer124@example.com,+919900000124,Mumbai,Maharashtra,REGULAR,2024-09-07,2024-09-07 00:00:00
+C00125,Emily,Evans,customer125@example.com,+919900000125,Pune,Maharashtra,PREMIUM,2024-02-17,2024-02-17 00:00:00
+C00126,Leslie,Walton,customer126@example.com,+919900000126,Kolkata,West Bengal,PREMIUM,2024-01-23,2024-01-23 00:00:00
+C00127,Charles,Ellis,customer127@example.com,+919900000127,Mumbai,Maharashtra,REGULAR,2024-03-07,2024-03-07 00:00:00
+C00128,Yolanda,Ferrell,customer128@example.com,+919900000128,Pune,Maharashtra,NEW,2024-08-14,2024-08-14 00:00:00
+C00129,Charles,Lewis,customer129@example.com,+919900000129,Kolkata,West Bengal,REGULAR,2024-01-05,2024-01-05 00:00:00
+C00130,Joseph,Mahoney,customer130@example.com,+919900000130,Delhi,Delhi,NEW,2024-12-19,2024-12-19 00:00:00
+C00131,Nicole,Suarez,customer131@example.com,+919900000131,Mumbai,Maharashtra,NEW,2024-01-19,2024-01-19 00:00:00
+C00132,Mike,Moore,customer132@example.com,+919900000132,Delhi,Delhi,PREMIUM,2024-10-09,2024-10-09 00:00:00
+C00133,Martha,Warner,customer133@example.com,+919900000133,Kolkata,West Bengal,PREMIUM,2024-03-06,2024-03-06 00:00:00
+C00134,Cheryl,Archer,customer134@example.com,+919900000134,Kolkata,West Bengal,PREMIUM,2024-07-05,2024-07-05 00:00:00
+C00135,Destiny,Smith,customer135@example.com,+919900000135,Delhi,Delhi,NEW,2024-04-17,2024-04-17 00:00:00
+C00136,Lisa,Evans,customer136@example.com,+919900000136,Mumbai,Maharashtra,NEW,2024-02-22,2024-02-22 00:00:00
+C00137,Elizabeth,Mcmillan,customer137@example.com,+919900000137,Delhi,Delhi,REGULAR,2024-07-27,2024-07-27 00:00:00
+C00138,Dennis,Wilson,customer138@example.com,+919900000138,Delhi,Delhi,PREMIUM,2024-03-24,2024-03-24 00:00:00
+C00139,Daniel,Tran,customer139@example.com,+919900000139,Delhi,Delhi,NEW,2024-01-13,2024-01-13 00:00:00
+C00140,Joseph,Jacobs,customer140@example.com,+919900000140,Pune,Maharashtra,NEW,2024-06-19,2024-06-19 00:00:00
+C00141,Jennifer,Harris,customer141@example.com,+919900000141,Mumbai,Maharashtra,REGULAR,2024-05-07,2024-05-07 00:00:00
+C00142,Cynthia,Baker,customer142@example.com,+919900000142,Kolkata,West Bengal,PREMIUM,2024-12-25,2024-12-25 00:00:00
+C00143,Tracy,Whitehead,customer143@example.com,+919900000143,Pune,Maharashtra,REGULAR,2024-01-20,2024-01-20 00:00:00
+C00144,Meghan,Davis,customer144@example.com,+919900000144,Pune,Maharashtra,PREMIUM,2024-04-12,2024-04-12 00:00:00
+C00145,Rodney,Hill,customer145@example.com,+919900000145,Delhi,Delhi,REGULAR,2024-06-05,2024-06-05 00:00:00
+C00146,Adam,Wise,customer146@example.com,+919900000146,Delhi,Delhi,PREMIUM,2024-01-13,2024-01-13 00:00:00
+C00147,Dana,Green,customer147@example.com,+919900000147,Mumbai,Maharashtra,REGULAR,2024-06-17,2024-06-17 00:00:00
+C00148,Joyce,Arnold,customer148@example.com,+919900000148,Mumbai,Maharashtra,NEW,2024-05-22,2024-05-22 00:00:00
+C00149,Ronald,Smith,customer149@example.com,+919900000149,Pune,Maharashtra,NEW,2024-09-17,2024-09-17 00:00:00
+C00150,Charles,Ware,customer150@example.com,+919900000150,Mumbai,Maharashtra,REGULAR,2024-10-01,2024-10-01 00:00:00
+C00151,Rebecca,Gardner,customer151@example.com,+919900000151,Mumbai,Maharashtra,REGULAR,2024-02-29,2024-02-29 00:00:00
+C00152,Mary,Aguilar,customer152@example.com,+919900000152,Mumbai,Maharashtra,REGULAR,2024-10-24,2024-10-24 00:00:00
+C00153,Earl,Anderson,customer153@example.com,+919900000153,Pune,Maharashtra,PREMIUM,2024-02-25,2024-02-25 00:00:00
+C00154,Kyle,Nolan,customer154@example.com,+919900000154,Pune,Maharashtra,NEW,2024-06-09,2024-06-09 00:00:00
+C00155,Laura,Valencia,customer155@example.com,+919900000155,Kolkata,West Bengal,PREMIUM,2024-09-18,2024-09-18 00:00:00
+C00156,Rachel,Clark,customer156@example.com,+919900000156,Delhi,Delhi,PREMIUM,2024-10-22,2024-10-22 00:00:00
+C00157,John,Garcia,customer157@example.com,+919900000157,Pune,Maharashtra,REGULAR,2024-01-23,2024-01-23 00:00:00
+C00158,Kimberly,Henson,customer158@example.com,+919900000158,Delhi,Delhi,PREMIUM,2024-09-23,2024-09-23 00:00:00
+C00159,Richard,Oliver,customer159@example.com,+919900000159,Kolkata,West Bengal,NEW,2024-08-08,2024-08-08 00:00:00
+C00160,Eric,Spears,customer160@example.com,+919900000160,Mumbai,Maharashtra,NEW,2024-06-18,2024-06-18 00:00:00
+C00161,Michelle,Cherry,customer161@example.com,+919900000161,Mumbai,Maharashtra,NEW,2024-03-04,2024-03-04 00:00:00
+C00162,Lisa,Keith,customer162@example.com,+919900000162,Pune,Maharashtra,PREMIUM,2024-06-07,2024-06-07 00:00:00
+C00163,Angel,Doyle,customer163@example.com,+919900000163,Mumbai,Maharashtra,NEW,2024-07-25,2024-07-25 00:00:00
+C00164,Martin,Galvan,customer164@example.com,+919900000164,Delhi,Delhi,PREMIUM,2024-03-06,2024-03-06 00:00:00
+C00165,Leah,Shields,customer165@example.com,+919900000165,Pune,Maharashtra,NEW,2024-12-06,2024-12-06 00:00:00
+C00166,Lisa,Adams,customer166@example.com,+919900000166,Mumbai,Maharashtra,PREMIUM,2024-03-30,2024-03-30 00:00:00
+C00167,Kristin,Rodriguez,customer167@example.com,+919900000167,Kolkata,West Bengal,PREMIUM,2024-10-07,2024-10-07 00:00:00
+C00168,Monica,Garrison,customer168@example.com,+919900000168,Delhi,Delhi,PREMIUM,2024-05-26,2024-05-26 00:00:00
+C00169,Jeffrey,Velasquez,customer169@example.com,+919900000169,Mumbai,Maharashtra,PREMIUM,2024-10-23,2024-10-23 00:00:00
+C00170,Steven,Torres,customer170@example.com,+919900000170,Pune,Maharashtra,NEW,2024-08-14,2024-08-14 00:00:00
+C00171,Laura,Perez,customer171@example.com,+919900000171,Pune,Maharashtra,NEW,2024-04-19,2024-04-19 00:00:00
+C00172,Andrew,Lee,customer172@example.com,+919900000172,Kolkata,West Bengal,PREMIUM,2024-03-27,2024-03-27 00:00:00
+C00173,Mark,Lin,customer173@example.com,+919900000173,Mumbai,Maharashtra,REGULAR,2024-09-20,2024-09-20 00:00:00
+C00174,Tammy,Ramirez,customer174@example.com,+919900000174,Mumbai,Maharashtra,REGULAR,2024-04-30,2024-04-30 00:00:00
+C00175,Darlene,Ross,customer175@example.com,+919900000175,Delhi,Delhi,REGULAR,2024-04-11,2024-04-11 00:00:00
+C00176,Tina,Herrera,customer176@example.com,+919900000176,Delhi,Delhi,PREMIUM,2024-01-24,2024-01-24 00:00:00
+C00177,Sheila,Wilson,customer177@example.com,+919900000177,Kolkata,West Bengal,PREMIUM,2024-11-08,2024-11-08 00:00:00
+C00178,Tara,White,customer178@example.com,+919900000178,Delhi,Delhi,NEW,2024-07-31,2024-07-31 00:00:00
+C00179,Sydney,Baker,customer179@example.com,+919900000179,Pune,Maharashtra,PREMIUM,2024-12-22,2024-12-22 00:00:00
+C00180,Daniel,Hamilton,customer180@example.com,+919900000180,Delhi,Delhi,REGULAR,2024-07-23,2024-07-23 00:00:00
+C00181,Jessica,Edwards,customer181@example.com,+919900000181,Kolkata,West Bengal,REGULAR,2024-12-01,2024-12-01 00:00:00
+C00182,Catherine,Dixon,customer182@example.com,+919900000182,Delhi,Delhi,REGULAR,2024-08-05,2024-08-05 00:00:00
+C00183,Paul,Ray,customer183@example.com,+919900000183,Pune,Maharashtra,REGULAR,2024-12-22,2024-12-22 00:00:00
+C00184,Jonathan,Fletcher,customer184@example.com,+919900000184,Delhi,Delhi,REGULAR,2024-10-12,2024-10-12 00:00:00
+C00185,Aaron,Frost,customer185@example.com,+919900000185,Delhi,Delhi,PREMIUM,2024-08-21,2024-08-21 00:00:00
+C00186,Amanda,Ball,customer186@example.com,+919900000186,Mumbai,Maharashtra,PREMIUM,2024-12-07,2024-12-07 00:00:00
+C00187,Judy,Lambert,customer187@example.com,+919900000187,Pune,Maharashtra,NEW,2024-11-09,2024-11-09 00:00:00
+C00188,Michael,Jones,customer188@example.com,+919900000188,Delhi,Delhi,NEW,2024-08-16,2024-08-16 00:00:00
+C00189,Elizabeth,Rivera,customer189@example.com,+919900000189,Pune,Maharashtra,PREMIUM,2024-08-31,2024-08-31 00:00:00
+C00190,Lee,Charles,customer190@example.com,+919900000190,Mumbai,Maharashtra,NEW,2024-05-06,2024-05-06 00:00:00
+C00191,Jennifer,Evans,customer191@example.com,+919900000191,Delhi,Delhi,PREMIUM,2024-09-05,2024-09-05 00:00:00
+C00192,Kyle,Ortiz,customer192@example.com,+919900000192,Kolkata,West Bengal,NEW,2024-08-13,2024-08-13 00:00:00
+C00193,Richard,Phillips,customer193@example.com,+919900000193,Delhi,Delhi,PREMIUM,2024-05-26,2024-05-26 00:00:00
+C00194,David,Fisher,customer194@example.com,+919900000194,Mumbai,Maharashtra,NEW,2024-06-20,2024-06-20 00:00:00
+C00195,Shelby,Byrd,customer195@example.com,+919900000195,Delhi,Delhi,REGULAR,2024-02-11,2024-02-11 00:00:00
+C00196,Raven,Gilbert,customer196@example.com,+919900000196,Pune,Maharashtra,NEW,2024-04-28,2024-04-28 00:00:00
+C00197,Kevin,Kelley,customer197@example.com,+919900000197,Delhi,Delhi,REGULAR,2024-03-19,2024-03-19 00:00:00
+C00198,Aaron,Mitchell,customer198@example.com,+919900000198,Pune,Maharashtra,PREMIUM,2024-07-31,2024-07-31 00:00:00
+C00199,Russell,Carpenter,customer199@example.com,+919900000199,Pune,Maharashtra,PREMIUM,2024-10-04,2024-10-04 00:00:00
+C00200,Diana,Marshall,customer200@example.com,+919900000200,Delhi,Delhi,PREMIUM,2024-02-01,2024-02-01 00:00:00

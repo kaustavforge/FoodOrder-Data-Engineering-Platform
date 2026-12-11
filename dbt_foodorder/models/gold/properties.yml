@@ -1,0 +1,285 @@
+version: 2
+
+models:
+
+  # -----------------------------------------------
+  # GOLD - CUSTOMER DIMENSION (SCD TYPE 2)
+  # -----------------------------------------------
+  - name: dim_customers
+    description: >
+      Historical customer dimension implementing SCD Type 2.
+      Maintains one row for each customer version with effective
+      date ranges and a unique BIGINT surrogate key per version.
+
+    columns:
+      - name: customer_key
+        description: >
+          Unique integer surrogate key identifying a specific
+          historical version of a customer.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: customer_id
+        description: Natural business key identifying the customer.
+        data_tests:
+          - not_null
+
+      - name: effective_from
+        description: Timestamp when this customer version became valid.
+        data_tests:
+          - not_null
+
+      - name: effective_to
+        description: >
+          Timestamp when this customer version expired.
+          Current versions use the high-date value 9999-12-31.
+        data_tests:
+          - not_null
+
+      - name: is_current
+        description: Indicates whether this is the customer's current version.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - true
+                  - false
+
+
+  # -----------------------------------------------
+  # GOLD - RESTAURANT DIMENSION (SCD TYPE 1)
+  # -----------------------------------------------
+  - name: dim_restaurants
+    description: >
+      Current-state restaurant dimension implementing SCD Type 1.
+      Maintains one row per restaurant with a persistent BIGINT
+      surrogate key.
+
+    columns:
+      - name: restaurant_key
+        description: Unique integer surrogate key for the restaurant.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: restaurant_id
+        description: Natural business key identifying the restaurant.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - FOOD ITEM DIMENSION (SCD TYPE 1)
+  # -----------------------------------------------
+  - name: dim_food_items
+    description: >
+      Current-state food item dimension implementing SCD Type 1.
+      Maintains one row per food item with a persistent BIGINT
+      surrogate key. Order-time unit prices are retained in fact_orders.
+
+    columns:
+      - name: food_item_key
+        description: Unique integer surrogate key for the food item.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: food_item_id
+        description: Natural business key identifying the food item.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: restaurant_id
+        description: Restaurant that owns or offers the food item.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_restaurants')
+                field: restaurant_id
+
+
+  # -----------------------------------------------
+  # GOLD - DATE DIMENSION
+  # -----------------------------------------------
+  - name: dim_date
+    description: >
+      Calendar dimension containing date attributes such as
+      day, month, quarter, year and weekend indicators.
+      Uses an integer YYYYMMDD date key.
+
+    columns:
+      - name: date_key
+        description: Integer date key in YYYYMMDD format.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: date_day
+        description: Calendar date represented by this dimension row.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - ORDER FACT
+  # -----------------------------------------------
+  - name: fact_orders
+    description: >
+      Incremental order-header fact table with one row per order.
+      Uses order_id as the incremental MERGE key and maintains
+      integer surrogate keys for customer, restaurant, food item
+      and order records.
+
+    columns:
+      - name: order_id
+        description: Natural business key identifying the order.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: order_key
+        description: Unique BIGINT surrogate key identifying the order.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: customer_key
+        description: >
+          Customer dimension surrogate key resolved using the
+          customer version valid at the order timestamp.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_key
+
+      - name: restaurant_key
+        description: Restaurant dimension surrogate key associated with the order.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_restaurants')
+                field: restaurant_key
+
+      - name: food_item_key
+        description: Food item dimension surrogate key associated with the order.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_food_items')
+                field: food_item_key
+
+      - name: order_date_key
+        description: Date dimension key derived from the order timestamp.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+
+
+  # -----------------------------------------------
+  # GOLD - ORDER ANALYTICS OBT
+  # -----------------------------------------------
+  - name: obt_order_analytics
+    description: >
+      Wide order-level analytics table combining order facts,
+      customer attributes, restaurant details, food item details
+      and calendar attributes for reporting and analysis.
+
+    columns:
+      - name: order_id
+        description: Natural business key identifying each order.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - DAILY SALES AGGREGATE
+  # -----------------------------------------------
+  - name: agg_daily_sales
+    description: >
+      Daily sales aggregate containing order counts,
+      delivered and cancelled order counts, delivered revenue
+      and average delivered order value.
+
+    columns:
+      - name: order_date_key
+        description: Date dimension key representing the aggregation date.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - RESTAURANT PERFORMANCE AGGREGATE
+  # -----------------------------------------------
+  - name: agg_restaurant_performance
+    description: >
+      Restaurant-level performance metrics including total orders,
+      delivered orders, cancellations, delivered order value,
+      average delivery duration and customer ratings.
+
+    columns:
+      - name: restaurant_key
+        description: Restaurant dimension surrogate key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: restaurant_id
+        description: Natural business key identifying the restaurant.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - CUSTOMER BEHAVIOR AGGREGATE
+  # -----------------------------------------------
+  - name: agg_customer_behavior
+    description: >
+      Customer-level behavioral metrics including delivered order
+      counts, observed lifetime value, average order value and
+      the timestamp of the last delivered order.
+      Uses the current customer profile.
+
+    columns:
+      - name: customer_id
+        description: Natural business key identifying the customer.
+        data_tests:
+          - not_null
+          - unique
+
+
+  # -----------------------------------------------
+  # GOLD - FOOD ITEM PERFORMANCE AGGREGATE
+  # -----------------------------------------------
+  - name: agg_food_item_performance
+    description: >
+      Food item-level performance metrics including delivered
+      quantities, delivered order value and delivered order counts.
+
+    columns:
+      - name: food_item_key
+        description: Food item dimension surrogate key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: food_item_id
+        description: Natural business key identifying the food item.
+        data_tests:
+          - not_null
+          - unique

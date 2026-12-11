@@ -1,0 +1,2 @@
+order_id,customer_id,restaurant_id,food_item_id,order_timestamp,quantity,unit_price,discount_amount,tax_amount,delivery_fee,payment_method,order_status,delivery_timestamp,customer_rating,updated_at
+O00000003,C00081,R005,F0035,2025-03-26 09:52:00,4,477.53,0.0,95.51,50,WALLET,CANCELLED,,,2026-02-05 09:00:00

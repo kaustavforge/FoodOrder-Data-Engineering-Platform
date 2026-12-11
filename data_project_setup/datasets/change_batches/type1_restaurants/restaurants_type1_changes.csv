@@ -1,0 +1,2 @@
+restaurant_id,restaurant_name,cuisine_type,city,state,restaurant_rating,is_active,updated_at
+R001,Lowe-Dixon Kitchen - Updated,Modern Bengali,Pune,Maharashtra,4.9,True,2026-02-04 09:00:00

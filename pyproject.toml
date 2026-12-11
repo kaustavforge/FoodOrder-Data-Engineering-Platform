@@ -1,0 +1,25 @@
+
+[project]
+name = "foodorder-data-platform"
+version = "0.1.0"
+description = "Food Order Data Engineering & Analytics Platform"
+requires-python = ">=3.12,<3.14"
+
+dependencies = [
+    "pandas>=2.2",
+    "faker>=30",
+    "psycopg[binary]>=3.2",
+    "python-dotenv>=1.0",
+    "requests>=2.32",
+    "pydantic>=2.9,<3",
+    # Dagster 1.13 family
+    "dagster>=1.13,<1.14",
+    "dagster-webserver>=1.13,<1.14",
+    "dagster-dg-cli>=1.13,<1.14",
+    "dagster-dbt>=0.29,<0.30",
+    # dbt
+    "dbt-core>=1.11.2,<2",
+    "dbt-databricks>=1.13,<2",
+    # Databricks
+    "databricks-sdk>=0.72.0",
+]

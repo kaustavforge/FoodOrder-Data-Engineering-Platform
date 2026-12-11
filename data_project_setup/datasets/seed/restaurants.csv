@@ -1,0 +1,16 @@
+restaurant_id,restaurant_name,cuisine_type,city,state,restaurant_rating,is_active,updated_at
+R001,Lowe-Dixon Kitchen,Fast Food,Pune,Maharashtra,4.9,True,2024-01-01 00:00:00
+R002,"Jackson, Miller and Robertson Kitchen",Fast Food,Kolkata,West Bengal,3.8,True,2024-01-01 00:00:00
+R003,"Harvey, Davis and Crane Kitchen",Italian,Kolkata,West Bengal,3.6,True,2024-01-01 00:00:00
+R004,Chambers and Sons Kitchen,Bengali,Pune,Maharashtra,4.1,True,2024-01-01 00:00:00
+R005,Hernandez Inc Kitchen,Bengali,Delhi,Delhi,3.4,True,2024-01-01 00:00:00
+R006,Riggs PLC Kitchen,Bengali,Pune,Maharashtra,3.1,True,2024-01-01 00:00:00
+R007,Gibson Ltd Kitchen,Bengali,Mumbai,Maharashtra,4.4,True,2024-01-01 00:00:00
+R008,"Lee, Horton and Snyder Kitchen",Chinese,Pune,Maharashtra,5.0,True,2024-01-01 00:00:00
+R009,Hernandez Ltd Kitchen,Bengali,Kolkata,West Bengal,4.2,True,2024-01-01 00:00:00
+R010,Stafford Inc Kitchen,Indian,Kolkata,West Bengal,4.3,True,2024-01-01 00:00:00
+R011,Robinson-Brock Kitchen,Bengali,Delhi,Delhi,3.4,True,2024-01-01 00:00:00
+R012,"Holmes, Williams and Wright Kitchen",Bengali,Mumbai,Maharashtra,3.7,True,2024-01-01 00:00:00
+R013,Bryant Group Kitchen,Italian,Pune,Maharashtra,3.7,True,2024-01-01 00:00:00
+R014,"Schmidt, Hansen and Stewart Kitchen",Italian,Pune,Maharashtra,4.5,True,2024-01-01 00:00:00
+R015,Salazar-Ball Kitchen,Italian,Pune,Maharashtra,4.7,True,2024-01-01 00:00:00

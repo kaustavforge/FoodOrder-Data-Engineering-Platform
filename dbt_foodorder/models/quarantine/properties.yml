@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: quarantine_customers
+    description: "Customer records rejected because the primary key or updated_at timestamp is missing."
+    columns:
+      - name: _quarantine_reason
+        description: "Reason why the customer record was quarantined."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - MISSING_PRIMARY_KEY
+                  - MISSING_UPDATED_AT
+
+  - name: quarantine_restaurants
+    description: "Restaurant records rejected because the primary key or updated_at timestamp is missing."
+    columns:
+      - name: _quarantine_reason
+        description: "Reason why the restaurant record was quarantined."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - MISSING_PRIMARY_KEY
+                  - MISSING_UPDATED_AT
+
+  - name: quarantine_food_items
+    description: "Food item records rejected because the primary key or updated_at timestamp is missing."
+    columns:
+      - name: _quarantine_reason
+        description: "Reason why the food item record was quarantined."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - MISSING_PRIMARY_KEY
+                  - MISSING_UPDATED_AT
+
+  - name: quarantine_orders
+    description: "Order records rejected because the primary key or updated_at timestamp is missing."
+    columns:
+      - name: _quarantine_reason
+        description: "Reason why the order record was quarantined."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - MISSING_PRIMARY_KEY
+                  - MISSING_UPDATED_AT

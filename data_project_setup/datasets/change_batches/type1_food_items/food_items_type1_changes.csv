@@ -1,0 +1,2 @@
+food_item_id,restaurant_id,item_name,category,unit_price,is_vegetarian,is_available,updated_at
+F0001,R001,Pizza 1 - Revised,Chef Specials,608.33,True,True,2026-02-04 10:00:00

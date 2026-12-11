@@ -1,0 +1,21 @@
+-- Delivery and customer-experience measures based on fact_orders columns.
+
+Orders with Recorded Delivery Duration =
+CALCULATE(
+    DISTINCTCOUNT(fact_orders[order_id]),
+    fact_orders[order_status] = "DELIVERED",
+    NOT ISBLANK(fact_orders[delivery_duration_minutes])
+)
+
+Average Customer Rating =
+CALCULATE(
+    AVERAGE(fact_orders[customer_rating]),
+    fact_orders[order_status] = "DELIVERED"
+)
+
+Delivered Orders without Duration =
+CALCULATE(
+    DISTINCTCOUNT(fact_orders[order_id]),
+    fact_orders[order_status] = "DELIVERED",
+    ISBLANK(fact_orders[delivery_duration_minutes])
+)

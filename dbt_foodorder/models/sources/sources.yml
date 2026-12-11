@@ -1,0 +1,55 @@
+version: 2
+
+sources:
+  - name: raw_foodorder
+    description: >
+      Neon PostgreSQL tables replicated into managed Delta
+      tables by Databricks Lakeflow Connect.
+
+    database: food_order
+    schema: raw
+
+    tables:
+      - name: customers
+        description: >
+          Current-state customer records.
+          Customer history is captured by the dbt snapshot.
+        config:
+          meta:
+            dagster:
+              asset_key:
+                - raw_foodorder
+                - customers
+
+      - name: restaurants
+        description: >
+          Current-state restaurant records;
+          used for the Type 1 restaurant dimension.
+        config:
+          meta:
+            dagster:
+              asset_key:
+                - raw_foodorder
+                - restaurants
+
+      - name: food_items
+        description: >
+          Current-state menu item records;
+          used for the Type 1 food item dimension.
+        config:
+          meta:
+            dagster:
+              asset_key:
+                - raw_foodorder
+                - food_items
+
+      - name: orders
+        description: >
+          Current-state order-header records;
+          changes merge by order_id.
+        config:
+          meta:
+            dagster:
+              asset_key:
+                - raw_foodorder
+                - orders

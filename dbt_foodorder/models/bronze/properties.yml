@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: br_customers
+    description: "Bronze layer model for customers data"
+    columns:
+      - name: customer_id
+        description: "Primary key for the customers table"
+        data_tests: 
+          - unique
+          - not_null
+      - name: updated_at
+        description: "Timestamp of the last update for the customer record"
+        data_tests:
+          - not_null
+  - name: br_restaurants
+    description: "Bronze layer model for restaurants data"
+    columns:
+      - name: restaurant_id
+        description: "Primary key for the restaurants table"
+        data_tests:
+          - unique
+          - not_null
+      - name: updated_at
+        description: "Timestamp of the last update for the restaurant record"
+        data_tests:
+          - not_null
+  - name: br_food_items
+    description: "Bronze layer model for food items data"
+    columns:
+      - name: food_item_id
+        description: "Primary key for the food items table"
+        data_tests:
+          - unique
+          - not_null
+      - name: updated_at
+        description: "Timestamp of the last update for the food item record"
+        data_tests:
+          - not_null
+  - name: br_orders
+    description: "Bronze layer model for orders data"
+    columns:
+      - name: order_id
+        description: "Primary key for the orders table"
+        data_tests:
+          - unique
+          - not_null
+      - name: updated_at
+        description: "Timestamp of the last update for the order record"
+        data_tests:
+          - not_null

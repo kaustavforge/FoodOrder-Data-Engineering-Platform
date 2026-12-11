@@ -1,0 +1,31 @@
+-- Requires an active relationship:
+-- dim_date[date_key] (one) -> fact_orders[order_date_key] (many)
+-- Mark dim_date[date_day] as the date column for the date table.
+
+Delivered Sales MTD =
+TOTALMTD(
+    [Delivered Order Value],
+    dim_date[date_day]
+)
+
+Delivered Sales YTD =
+TOTALYTD(
+    [Delivered Order Value],
+    dim_date[date_day]
+)
+
+Delivered Sales Previous Year =
+CALCULATE(
+    [Delivered Order Value],
+    DATEADD(dim_date[date_day], -1, YEAR)
+)
+
+Delivered Sales YoY Change =
+[Delivered Order Value] - [Delivered Sales Previous Year]
+
+Delivered Sales YoY Growth % =
+DIVIDE(
+    [Delivered Sales YoY Change],
+    [Delivered Sales Previous Year],
+    0
+)

@@ -1,0 +1,23 @@
+-- These measures reuse the base measures from foodorder_measures.dax.
+-- Use them with dim_restaurants or dim_food_items fields in visuals.
+
+Restaurant Delivered Sales =
+[Delivered Order Value]
+
+Restaurant Delivered Orders =
+[Delivered Orders]
+
+Restaurant Average Delivery Minutes =
+[Average Delivery Minutes]
+
+Food Item Delivered Quantity =
+CALCULATE(
+    SUM(fact_orders[quantity]),
+    fact_orders[order_status] = "DELIVERED"
+)
+
+Food Item Delivered Order Count =
+[Delivered Orders]
+
+Food Item Delivered Sales =
+[Delivered Order Value]

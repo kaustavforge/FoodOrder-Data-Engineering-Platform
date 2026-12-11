@@ -1,0 +1,5 @@
+load_from:
+  - python_file:
+      relative_path: foodorder_dagster/definitions.py
+      working_directory: .
+      location_name: foodorder_dagster

@@ -1,0 +1,143 @@
+version: 2
+
+models:
+  # -----------------------------------------------
+  # SILVER - CUSTOMERS
+  # Current-state table; historical versions in snapshot
+  # -----------------------------------------------
+  - name: stg_customers
+    description: >
+      Incremental current-state customer table.
+      Customer history is maintained through the
+      snap_customers dbt snapshot using SCD Type 2.
+
+    columns:
+      - name: customer_id
+        description: Unique customer business key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: updated_at
+        description: Source record's latest update timestamp.
+        data_tests:
+          - not_null
+
+      - name: email
+        description: Standardized customer email address.
+        data_tests:
+          - not_null
+
+
+  # -----------------------------------------------
+  # SILVER - RESTAURANTS
+  # Current-state Type 1 table
+  # -----------------------------------------------
+  - name: stg_restaurants
+    description: >
+      Incremental current-state restaurant staging table.
+      Restaurant changes follow SCD Type 1 behavior.
+
+    columns:
+      - name: restaurant_id
+        description: Unique restaurant business key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: updated_at
+        description: Source record's latest update timestamp.
+        data_tests:
+          - not_null
+
+
+  # -----------------------------------------------
+  # SILVER - FOOD ITEMS
+  # Current-state Type 1 table
+  # -----------------------------------------------
+  - name: stg_food_items
+    description: >
+      Incremental current-state food item staging table.
+      Food item changes follow SCD Type 1 behavior.
+
+    columns:
+      - name: food_item_id
+        description: Unique food item business key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: updated_at
+        description: Source record's latest update timestamp.
+        data_tests:
+          - not_null
+
+      - name: restaurant_id
+        description: Restaurant associated with the food item.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_restaurants')
+                field: restaurant_id
+
+
+  # -----------------------------------------------
+  # SILVER - ORDERS
+  # Current-state order table using incremental MERGE
+  # -----------------------------------------------
+  - name: stg_orders
+    description: >
+      Incremental current-state order staging table.
+      Uses order_id as the MERGE key and retains
+      the latest available order state.
+
+    columns:
+      - name: order_id
+        description: Unique order business key.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: updated_at
+        description: Source record's latest update timestamp.
+        data_tests:
+          - not_null
+
+      - name: order_status
+        description: Current order status.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - DELIVERED
+                  - CANCELLED
+                  - PENDING
+
+      - name: customer_id
+        description: Customer who placed the order.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+
+      - name: restaurant_id
+        description: Restaurant fulfilling the order.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_restaurants')
+                field: restaurant_id
+
+      - name: food_item_id
+        description: Food item associated with the order.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_food_items')
+                field: food_item_id

@@ -1,0 +1,10 @@
+snapshots:
+  - name: snap_customers
+    description: SCD Type 2 history for customer attributes. The source relation is the current-state Silver customer model.
+    relation: ref('stg_customers')
+    config:
+      schema: silver
+      unique_key: customer_id
+      strategy: timestamp
+      updated_at: updated_at
+      hard_deletes: ignore

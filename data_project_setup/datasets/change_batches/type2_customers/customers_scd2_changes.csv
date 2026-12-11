@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,phone,city,state,customer_segment,registration_date,updated_at
+C00001,Danielle,Johnson,customer1@example.com,+919900000001,Delhi,Delhi,PREMIUM,2024-11-23,2026-02-01 09:00:00
+C00002,Joshua,Walker,customer2@example.com,+919900000002,Kolkata,West Bengal,REGULAR,2024-05-20,2026-02-02 09:00:00
+C00003,Jill,Rhodes,customer3@example.com,+919900000003,Mumbai,Maharashtra,PREMIUM,2024-03-12,2026-02-03 09:00:00

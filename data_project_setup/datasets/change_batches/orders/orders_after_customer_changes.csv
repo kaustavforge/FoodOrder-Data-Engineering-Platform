@@ -1,0 +1,4 @@
+order_id,customer_id,restaurant_id,food_item_id,order_timestamp,quantity,unit_price,discount_amount,tax_amount,delivery_fee,payment_method,order_status,delivery_timestamp,customer_rating,updated_at
+OTEST00001,C00001,R001,F0001,2026-02-06 09:00:00,1,608.33,30.42,28.90,30.00,UPI,DELIVERED,2026-02-06 09:40:00,5,2026-02-06 09:40:00
+OTEST00002,C00002,R001,F0001,2026-02-07 09:00:00,2,608.33,60.83,57.79,30.00,UPI,DELIVERED,2026-02-07 09:40:00,5,2026-02-07 09:40:00
+OTEST00003,C00003,R001,F0001,2026-02-08 09:00:00,3,608.33,91.25,86.69,30.00,UPI,DELIVERED,2026-02-08 09:40:00,5,2026-02-08 09:40:00
